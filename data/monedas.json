@@ -1,0 +1,136 @@
+{
+  "currencies": [
+    {
+      "code": "USD",
+      "name": "Dólar Estadounidense",
+      "rateToUSD": 1,
+      "icon": "img/usd.png"
+    },
+    {
+      "code": "ARS",
+      "name": "Peso Argentino",
+      "rateToUSD": 0.001, 
+      "icon": "img/ars.png"
+    },
+    {
+      "code": "BTC",
+      "name": "Bitcoin",
+      "rateToUSD": 60000,
+      "icon": "img/btc.png"
+    },
+    {
+      "code": "ETH",
+      "name": "Ethereum",
+      "rateToUSD": 3000,
+      "icon": "img/eth.png"
+    },
+    {
+      "code": "XRP",
+      "name": "Ripple",
+      "rateToUSD": 0.5,
+      "icon": "img/xrp.png"
+    },
+    {
+      "code": "LTC",
+      "name": "Litecoin",
+      "rateToUSD": 150,
+      "icon": "img/ltc.png"
+    },
+    {
+      "code": "ADA",
+      "name": "Cardano",
+      "rateToUSD": 1.2,
+      "icon": "img/ada.png"
+    },
+    {
+      "code": "DOT",
+      "name": "Polkadot",
+      "rateToUSD": 20,
+      "icon": "img/dot.png"
+    },
+    {
+      "code": "BNB",
+      "name": "Binance Coin",
+      "rateToUSD": 400,
+      "icon": "img/bnb.png"
+    },
+    {
+      "code": "LINK",
+      "name": "Chainlink",
+      "rateToUSD": 25,
+      "icon": "img/link.png"
+    },
+    {
+      "code": "XLM",
+      "name": "Stellar",
+      "rateToUSD": 0.3,
+      "icon": "img/xlm.png"
+    },
+    {
+      "code": "UNI",
+      "name": "Uniswap",
+      "rateToUSD": 20,
+      "icon": "img/uni.png"
+    },
+    {
+      "code": "SOL",
+      "name": "Solana",
+      "rateToUSD": 150,
+      "icon": "img/sol.png"
+    },
+    {
+      "code": "LUNA",
+      "name": "Terra",
+      "rateToUSD": 30,
+      "icon": "img/luna.png"
+    },
+    {
+      "code": "AAVE",
+      "name": "Aave",
+      "rateToUSD": 250,
+      "icon": "img/aave.png"
+    },
+    {
+      "code": "VET",
+      "name": "VeChain",
+      "rateToUSD": 0.1,
+      "icon": "img/vet.png"
+    },
+    {
+      "code": "EOS",
+      "name": "EOS",
+      "rateToUSD": 4,
+      "icon": "img/eos.png"
+    },
+    {
+      "code": "TRX",
+      "name": "TRON",
+      "rateToUSD": 0.08,
+      "icon": "img/trx.png"
+    },
+    {
+      "code": "XMR",
+      "name": "Monero",
+      "rateToUSD": 200,
+      "icon": "img/xmr.png"
+    },
+    {
+      "code": "DASH",
+      "name": "Dash",
+      "rateToUSD": 150,
+      "icon": "img/dash.png"
+    },
+    {
+      "code": "NEO",
+      "name": "NEO",
+      "rateToUSD": 40,
+      "icon": "img/neo.png"
+    },
+    {
+      "code": "XTZ",
+      "name": "Tezos",
+      "rateToUSD": 5,
+      "icon": "img/xtz.png"
+    }
+  ]
+}
